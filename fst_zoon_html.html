@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FST ZOON - مطعم الأكل السريع</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link rel="stylesheet" href="./main.css">
+
+</head>
+<body>
+  <button onclick="toggleDarkMode()">🌙 تبديل الوضع</button>
+<header>
+<h2><i class="bi bi-burger"></i> FAST ZOON</h2>
+  <script>
+function toggleDarkMode() {
+  document.body.classList.toggle("dark");
+}
+</script>
+  <div>
+    <a onclick="showPage('homePage')">الرئيسية</a>
+    <a onclick="showPage('menuPage')">المنيو</a>
+    <a onclick="showPage('orderPage')">اطلب</a>
+  </div>
+
+  <div style="display:flex;gap:10px;align-items:center">
+    <input type="text" id="searchBox" placeholder="🔍 ابحث..." onkeyup="filterMenu()">
+    <button  onclick="toggleCart()">🛒 <span id="cartCount">0</span></button>
+  </div>
+  </header>
+<!-- =================== صفحة الرئيسية =================== -->
+   <div style="text-align:center;margin:20px;">
+  <button onclick="showPage('homePage')">🏠 الرئيسية</button>
+  <button onclick="showPage('menuPage')">📋 المنيو</button>
+  <button onclick="showPage('orderPage')">🛒 الطلب</button>
+</div>
+
+<!-- =================== صفحة الرئيسية =================== -->
+<div id="homePage" class="page active">
+  <section class="hero">
+    <h1>أهلاً بك في مطعم FAST ZOON</h1>
+    <p>أفضل أكلات سريعة بأسرع توصيل</p>
+<section class="container m-5 p-5">
+
+<div id="carouselExample" class="carousel slide">
+
+  <div class="carousel-inner">
+
+    <div class="carousel-item active " style="height: 300px; display: flex; justify-content: center; align-items: center;">
+      <img src="New folder (3)/70b2a99d-2e24-4876-bf51-ee43d658b7fb.png" class="d-block w-40" alt="burger">
+    </div>
+
+    <div class="carousel-item " style="height: 300px; display: flex; justify-content: center; align-items: center;">
+      <img src="New folder (3)/70b2a99d-2e24-4876-bf51-ee43d658b7fb.png" class="d-block w-40" alt="food">
+    </div>
+
+    <div class="carousel-item " style="height: 300px; display: flex; justify-content: center; align-items: center;">
+      <img src="New folder (3)/70b2a99d-2e24-4876-bf51-ee43d658b7fb.png" class="d-block w-40" alt="food">
+      <section><source media="(min-width: )" srcset=""></section>
+    </div>
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+
+</section>
+
+  </button>
+</div>
+
+  </section>
+</div>
+<!-- =================== صفحة المنيو =================== -->
+<div id="menuPage" class="page">
+<section id="menu" class="menu">
+
+  <article class="card menu-item" data-name="برجر" data-price="45">
+    <img src="New folder (3)/Discover the secret to making delicious, easy….jpg">
+    <h3>تشيز فرايز</h3>
+    <p>السعر: 45 ج</p>
+    <button onclick="addToCart('تشيز فرايز',45)">أضف للسلة</button>
+  </article>
+  <article class="card menu-item" data-name="برجر" data-price="45">
+    <img src="New folder (3)/Vegas Fried Chicken & Burger __ Behance.jpg">
+    <h3>تشيكن برجردبل</h3>
+    <p>السعر: 45 ج</p>
+    <button onclick="addToCart('تشيكن برجردبل',45)">أضف للسلة</button>
+  </article>
+  <article class="card menu-item" data-name="برجر" data-price="45">
+    <img src="New folder (3)/burger.jpg.jpg">
+    <h3>تشيكن برجر</h3>
+    <p>السعر: 45 ج</p>
+    <button onclick="addToCart('تشيكن برجر',45)">أضف للسلة</button>
+  </article>
+  <article class="card menu-item" data-name="برجر" data-price="45">
+    <img src="New folder (3)/burger.jpg.jpg">
+    <h3>تشيكن برجر</h3>
+    <p>السعر: 45 ج</p>
+    <button onclick="addToCart('تشيكن برجر',45)">أضف للسلة</button>
+  </article>
+  <article class="card menu-item" data-name="برجر" data-price="45">
+    <img src="New folder (3)/burger.jpg.jpg">
+    <h3>تشيكن برجر</h3>
+    <p>السعر: 45 ج</p>
+    <button onclick="addToCart('تشيكن برجر',45)">أضف للسلة</button>
+  </article>
+    <article class="card menu-item" data-name="برجر" data-price="45">
+    <img src="New folder (3)/burger.jpg.jpg">
+    <h3>تشيكن برجر</h3>
+    <p>السعر: 45 ج</p>
+    <button onclick="addToCart('تشيكن برجر',45)">أضف للسلة</button>
+  </article>
+  <article class="card menu-item" data-name="برجر" data-price="45">
+    <img src="New folder (3)/burger.jpg.jpg">
+    <h3>تشيكن برجر</h3>
+    <p>السعر: 45 ج</p>
+    <button onclick="addToCart('تشيكن برجر',45)">أضف للسلة</button>
+  </article>
+  <article class="card menu-item" data-name="برجر" data-price="45">
+    <img src="New folder (3)/burger.jpg.jpg">
+    <h3>تشيكن برجر</h3>
+    <p>السعر: 45 ج</p>
+    <button onclick="addToCart('تشيكن برجر',45)">أضف للسلة</button>
+  </article>
+  <article class="card menu-item" data-name="برجر" data-price="45">
+    <img src="New folder (3)/burger.jpg.jpg">
+    <h3>تشيكن برجر</h3>
+    <p>السعر: 45 ج</p>
+    <button onclick="addToCart('تشيكن برجر',45)">أضف للسلة</button>
+  </article>
+  <article class="card menu-item" data-name="برجر" data-price="45">
+    <img src="New folder (3)/burger.jpg.jpg">
+    <h3>تشيكن برجر</h3>
+    <p>السعر: 45 ج</p>
+    <button onclick="addToCart('تشيكن برجر',45)">أضف للسلة</button>
+  </article>
+  <article class="card menu-item" data-name="برجر" data-price="45">
+    <img src="New folder (3)/burger.jpg.jpg">
+    <h3>تشيكن برجر</h3>
+    <p>السعر: 45 ج</p>
+    <button onclick="addToCart('تشيكن برجر',45)">أضف للسلة</button>
+  </article>
+  <article class="card menu-item" data-name="برجر" data-price="45">
+    <img src="New folder (3)/burger.jpg.jpg">
+    <h3>تشيكن برجر</h3>
+    <p>السعر: 45 ج</p>
+    <button onclick="addToCart('تشيكن برجر',45)">أضف للسلة</button>
+  </article>
+
+  <article class="card menu-item" data-name="بطاطس" data-price="25">
+    <img src="New folder (3)/fries.jpg.jpg">
+    <h3>بطاطس </h3>
+    <p>السعر: 25 ج</p>
+    <button onclick="addToCart('بطاطس ',25)">أضف للسلة</button>
+  </article>
+
+  <article class="card menu-item" data-name="كول سلو" data-price="20">
+    <img src="New folder (3)/coleslaw.jpg.jpg">
+    <h3>كول سلو</h3>
+    <p>السعر: 20 ج</p>
+    <button onclick="addToCart('كول سلو',20)">أضف للسلة</button>
+  </article>
+
+  <article class="card menu-item" data-name="تشيكن كومبو" data-price="70">
+    <img src="New folder (3)/combo.jpg.jpg">
+    <h3>تشكين كومبو</h3>
+    <p>السعر: 70 ج</p>
+    <button onclick="addToCart('تشكين كومبو',70)">أضف للسلة</button>
+  </article>  <h1 style="grid-column:1/-1;text-align:center;color:white;">مشروبات</h1>
+
+  <article class="card menu-item" data-name="بيبسي" data-price="15">
+    <img src="New folder (3)/a0287900-9c81-47e7-a6cc-7324847a63c9.jpg">
+    <h3>بيبسي</h3>
+    <p>السعر: 15 ج</p>
+    <button onclick="addToCart('بيبسي',15)">أضف للسلة</button>
+  </article>
+
+  <article class="card menu-item" data-name="بيبسي" data-price="15">
+    <img src="New folder (3)/a0287900-9c81-47e7-a6cc-7324847a63c9.jpg">
+    <h3>بيبسي</h3>
+    <p>السعر: 15 ج</p>
+    <button onclick="addToCart('بيبسي',15)">أضف للسلة</button>
+  </article>
+  
+  <article class="card menu-item" data-name="بيبسي" data-price="15">
+    <img src="New folder (3)/a0287900-9c81-47e7-a6cc-7324847a63c9.jpg">
+    <h3>بيبسي</h3>
+    <p>السعر: 15 ج</p>
+    <button onclick="addToCart('بيبسي',15)">أضف للسلة</button>
+  </article>
+  
+  <article class="card menu-item" data-name="بيبسي" data-price="15">
+    <img src="New folder (3)/a0287900-9c81-47e7-a6cc-7324847a63c9.jpg">
+    <h3>بيبسي</h3>
+    <p>السعر: 15 ج</p>
+    <button onclick="addToCart('بيبسي',15)">أضف للسلة</button>
+  </article>
+  
+  <article class="card menu-item" data-name="بيبسي" data-price="15">
+    <img src="New folder (3)/a0287900-9c81-47e7-a6cc-7324847a63c9.jpg">
+    <h3>بيبسي</h3>
+    <p>السعر: 15 ج</p>
+    <button onclick="addToCart('بيبسي',15)">أضف للسلة</button>
+  </article>
+  
+  <article class="card menu-item" data-name="بيبسي" data-price="15">
+    <img src="New folder (3)/a0287900-9c81-47e7-a6cc-7324847a63c9.jpg">
+    <h3>بيبسي</h3>
+    <p>السعر: 15 ج</p>
+    <button onclick="addToCart('بيبسي',15)">أضف للسلة</button>
+  </article>
+  
+  <article class="card menu-item" data-name="بيبسي" data-price="15">
+    <img src="New folder (3)/a0287900-9c81-47e7-a6cc-7324847a63c9.jpg">
+    <h3>بيبسي</h3>
+    <p>السعر: 15 ج</p>
+    <button onclick="addToCart('بيبسي',15)">أضف للسلة</button>
+  </article>
+  <article class="card menu-item" data-name="ميرندا" data-price="15">
+    <img src="New folder (3)/😷😷.jpg" alt="">
+
+    <h3>ميرندا</h3>
+    <p>السعر: 15 ج</p>
+    <button onclick="addToCart('ميرندا',15)">أضف للسلة</button>
+  </article>
+
+  <article class="card menu-item" data-name="مياه" data-price="10">
+    <img src="New folder (3)/download.jpg">
+    <h3>مياه معدنية</h3>
+    <p>السعر: 10 ج</p>
+    <button onclick="addToCart('مياه معدنية',10)">أضف للسلة</button>
+  </article>
+
+  <article class="card menu-item" data-name="شويبس" data-price="18">
+    <img src="New folder (3)/0db98ea9-d039-4c29-a8e4-87edce65ae7a.jpg">
+    <h3>شويبس</h3>
+    <p>السعر: 18 ج</p>
+    <button onclick="addToCart('شويبس',18)">أضف للسلة</button>
+  </article>
+
+</section>
+</div>
+
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>صفحة الطلب - مطعم</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+
+<!-- =================== صفحة الطلب =================== -->
+<div id="orderPage" class="page">
+  <section class="order">
+    <h3>بيانات العميل</h3>
+
+    <input id="name" type="text" placeholder="الاسم">
+    <input id="phone" type="tel" placeholder="رقم الهاتف">
+    <textarea id="address" placeholder="العنوان"></textarea>
+
+    <button id="confirmOrder" class="btn">تأكيد الطلب</button>
+  </section>
+</div>
+
+<!-- صفحة افتراضية للتنقل -->
+<div id="menuPage" class="page hidden">
+  <section class="order">
+    <h3>مرحبا بك في صفحة المنيو</h3>
+    <p>تم الانتقال بنجاح بعد إدخال بيانات العميل.</p>
+  </section>
+</div>
+
+<script>
+// ================= تحديد العنصر عند الضغط ===================
+const inputs = document.querySelectorAll("#orderPage input, #orderPage textarea");
+
+inputs.forEach(el => {
+  el.addEventListener("click", () => {
+    inputs.forEach(i => i.classList.remove("selected"));
+    el.classList.add("selected");
+  });
+});
+
+// =================== التأكد من البيانات ======================
+document.getElementById("confirmOrder").addEventListener("click", () => {
+  let name = document.getElementById("name").value.trim();
+  let phone = document.getElementById("phone").value.trim();
+  let address = document.getElementById("address").value.trim();
+
+  if (name === "" || phone === "" || address === "") {
+    alert("❌ من فضلك أكمل البيانات قبل متابعة الطلب");
+    return;
+  }
+
+  // حفظ البيانات
+  localStorage.setItem("clientName", name);
+  localStorage.setItem("clientPhone", phone);
+  localStorage.setItem("clientAddress", address);
+
+  alert("✔ تم حفظ البيانات بنجاح!");
+
+  // التنقل لصفحة ثانية
+  showPage("menuPage");
+});
+
+// =================== دالة التنقل ======================
+function showPage(pageID) {
+  document.querySelectorAll(".page").forEach(p => p.classList.add("hidden"));
+  document.getElementById(pageID).classList.remove("hidden");
+}
+</script>
+
+</body>
+</html>
+
+<!-- =================== السلة =================== -->
+<div id="cart">
+  <h3> سلة المشتريات</h3>
+  <div id="cartItems"></div>
+  <hr>
+  <p><strong>الإجمالي: <span id="totalPrice">0</span> ج</strong></p>
+  <button onclick="sendCartToWhatsApp()" style="background:rgba(12, 104, 12, 0.737);color:rgb(255, 255, 255)">
+    إرسال الطلب واتساب
+  </button>
+</div>
+
+<footer>
+  © 2025 FST ZOON - MADE BY MAHMOUD EMAD
+</footer>
+
+<script>
+
+/* =================== 1) تمييز المنتج =================== */
+document.querySelectorAll('.card.menu-item').forEach(item=>{
+  item.addEventListener('click',()=>{
+
+    document.querySelectorAll('.card.menu-item')
+    .forEach(el=>el.classList.remove('selected'));
+
+    item.classList.add('selected');
+  });
+});
+
+/* =================== 2) نظام الصفحات =================== */
+function showPage(pageID){
+  document.querySelectorAll('.page')
+  .forEach(p=>p.classList.remove('active'));
+
+  document.getElementById(pageID).classList.add('active');
+
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+/* =================== 3) نظام السلة =================== */
+let cart = [];
+let isCartOpen = false;
+
+function addToCart(name,price){
+  cart.push({name,price});
+  updateCart();
+}
+
+function updateCart(){
+  const box = document.getElementById("cartItems");
+  const count = document.getElementById("cartCount");
+  const totalBox = document.getElementById("totalPrice");
+
+  box.innerHTML="";
+  let total=0;
+
+  cart.forEach((item,index)=>{
+    total+=item.price;
+    box.innerHTML+=`
+      <p>${item.name} - ${item.price} ج
+      <button onclick="removeFromCart(${index})">❌</button></p>
+    `;
+  });
+
+  totalBox.innerText=total;
+  count.innerText=cart.length;
+}
+
+function removeFromCart(i){
+  cart.splice(i,1);
+  updateCart();
+}
+
+function toggleCart(){
+  const c=document.getElementById("cart");
+  isCartOpen=!isCartOpen;
+  c.style.display=isCartOpen?"block":"none";
+}
+
+/* =================== 4) البحث =================== */
+function filterMenu(){
+  const v=document.getElementById("searchBox").value.toLowerCase();
+  document.querySelectorAll('.menu-item').forEach(item=>{
+    const name=item.getAttribute("data-name").toLowerCase();
+    item.style.display=name.includes(v)?"block":"none";
+  });
+}
+
+/* =================== 5) واتساب =================== */
+function sendCartToWhatsApp(){
+  const name=document.getElementById("name").value;
+  const phone=document.getElementById("phone").value;
+  const address=document.getElementById("address").value;
+
+  let msg=`طلب جديد%0Aالاسم: ${name}%0Aالهاتف: ${phone}%0Aالعنوان: ${address}%0A---%0A`;
+
+  cart.forEach(item=>{
+    msg+=`${item.name} - ${item.price} ج%0A`;
+  });
+
+  const total=cart.reduce((sum,i)=>sum+i.price,0);
+  msg+=`الإجمالي: ${total} ج`;
+
+  window.open(`https://wa.me/01149350744?text=${msg}`,'_blank');
+}
+
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
